@@ -8,6 +8,9 @@ public class Vehicle {
     protected int cargoCapacity;
     protected int fuelCapacity;
     protected int crashAccidents;
+    protected String soundSystem;
+    protected String sleeperCab;
+    protected int maxHeight;
 
     //generate vehicle constructor
     public Vehicle(String color, int numberOfPassangers, int cargoCapacity, int fuelCapacity) {
@@ -17,7 +20,11 @@ public class Vehicle {
         this.fuelCapacity = fuelCapacity;
     }
 
-    //getters and setters
+    //default constructor
+    public Vehicle() {
+    }
+
+    //getters and setters on ALL vehicles
     public String getColor() {
         return color;
     }
@@ -48,5 +55,38 @@ public class Vehicle {
 
     public void setCargoCapacity(int cargoCapacity) {
         this.cargoCapacity = cargoCapacity;
+    }
+
+    //generate getters/setters for the unique vehicle properties
+    public int getCrashAccidents() {
+        return crashAccidents;
+    }
+
+    public void setCrashAccidents(int crashAccidents) {
+        this.crashAccidents = crashAccidents;
+    }
+
+    public String getSoundSystem() {
+        return soundSystem;
+    }
+
+    public void setSoundSystem(String soundSystem) {
+        this.soundSystem = soundSystem;
+    }
+
+    public String getSleeperCab() {
+        return sleeperCab;
+    }
+
+    public void setSleeperCab(String sleeperCab) {
+        this.sleeperCab = sleeperCab;
+    }
+
+    public int getMaxHeight() {
+        return maxHeight;
+    }
+
+    public void setMaxHeight(int maxHeight) {
+        this.maxHeight = maxHeight;
     }
 }
